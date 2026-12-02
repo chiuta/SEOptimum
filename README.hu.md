@@ -54,7 +54,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg a böngészőben; internet nél
 
 ## Licenc
 
-MIT az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlba esetleg beépített harmadik féltől származó függvénykönyvtárak megtartják saját licencüket.
+Apache-2.0 az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlba esetleg beépített harmadik féltől származó függvénykönyvtárak megtartják saját licencüket.
 
 ## Audit
 

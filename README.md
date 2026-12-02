@@ -57,7 +57,7 @@ Download `index.html` and open it in a browser; it works without internet. Only 
 
 ## License
 
-MIT for the app's code and structure — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses.
+Apache-2.0 for the app's code and structure — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses.
 
 ## Audit
 

@@ -54,7 +54,7 @@ Scarica `index.html` e aprilo nel browser; funziona senza internet. Solo «Try f
 
 ## Licenza
 
-MIT per il codice e la struttura dell'app — vedi il file `LICENSE`. Le eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
+Apache-2.0 per il codice e la struttura dell'app — vedi il file `LICENSE`. Le eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
 
 ## Audit
 

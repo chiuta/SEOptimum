@@ -54,7 +54,7 @@ Lade `index.html` herunter und öffne sie im Browser; sie funktioniert ohne Inte
 
 ## Lizenz
 
-MIT für den Code und die Struktur der App — siehe Datei `LICENSE`. Eventuell in der Datei enthaltene Drittbibliotheken behalten ihre eigenen Lizenzen.
+Apache-2.0 für den Code und die Struktur der App — siehe Datei `LICENSE`. Eventuell in der Datei enthaltene Drittbibliotheken behalten ihre eigenen Lizenzen.
 
 ## Audit
 

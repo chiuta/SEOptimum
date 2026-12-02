@@ -54,7 +54,7 @@ Transfira `index.html` e abra-o no navegador; funciona sem internet. Só «Try f
 
 ## Licença
 
-MIT para o código e a estrutura da aplicação — ver o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Apache-2.0 para o código e a estrutura da aplicação — ver o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
 ## Auditoria
 
