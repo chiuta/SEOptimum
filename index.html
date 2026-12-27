@@ -8054,7 +8054,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="application-version" content="2.4.1">
 <meta name="last-updated" content="2026-12-27">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-eBEF6Xo6xM/aESnhnIxrAM9i2TIx4bIdAdy1AhU3yJA=' 'sha256-cvksJfU0NjW+yedgyJfXpknKl05xovjOUckZF3GEVzk=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-tckQT7QtlB90TB/eHNWmIzZkPZuGKkcrpYF2ev6M7u0=' 'sha256-+n3I25m3CUC5Pnpv60FbBh0yBeFdGv8PJvt+52GpcuI=' 'sha256-ZNsvdGRObLcnVIGzWJI4LGBdBnx0uiHcD/yt+URNyD0=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https: http:; connect-src *; base-uri 'none'; object-src 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-eBEF6Xo6xM/aESnhnIxrAM9i2TIx4bIdAdy1AhU3yJA=' 'sha256-cvksJfU0NjW+yedgyJfXpknKl05xovjOUckZF3GEVzk=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-b9FrEFPZBOLdtPJFs5LHQeAUBespsbb8U+cN8AbWoQA=' 'sha256-+n3I25m3CUC5Pnpv60FbBh0yBeFdGv8PJvt+52GpcuI=' 'sha256-ZNsvdGRObLcnVIGzWJI4LGBdBnx0uiHcD/yt+URNyD0=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https: http:; connect-src *; base-uri 'none'; object-src 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
 <title>SEOptimum — offline SEO workbench</title>
 <meta name="description" content="Offline, single-file SEO toolkit: on-page audit, SERP and social preview, schema generator, technical SEO files, readability. No account, zero telemetry.">
 <link rel="canonical" href="https://seoptimum.chiuta.ro/">
@@ -16846,8 +16846,8 @@ function renderAiTable() {
 function buildRobotsOutput() {
   const rows = robotsRulesDyn ? robotsRulesDyn.getRows() : [];
   const lines = ['User-agent: *'];
-  if (rows.length) rows.forEach(r => { if (r.path) lines.push((r.type === 'allow' ? 'Allow' : 'Disallow') + ': ' + r.path); });
-  else lines.push('Disallow:');
+  rows.forEach(r => { if (r.path) lines.push((r.type === 'allow' ? 'Allow' : 'Disallow') + ': ' + r.path); });
+  if (lines.length === 1) lines.push('Disallow:');
   const delay = $('#robotsCrawlDelay').value.trim();
   if (delay) lines.push('Crawl-delay: ' + delay);
   lines.push('');

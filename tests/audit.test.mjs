@@ -105,6 +105,17 @@ const ro = await p.textContent("#auditPlan");
 ok(ro.includes("Plan de acțiune") && ro.includes("Critic") && ro.includes("Salvează ca referință"), "plan în română");
 ok(ro.includes("Pagina este setată noindex"), "problemele în română");
 await p.__ctx.close();
+
+sect("robots.txt: regulă goală + bot blocat");
+p = await newPage();
+const robots = await p.evaluate(() => {
+  initRobotsTech();
+  const sel = document.querySelector('#robotsAiTable select[data-bot]');
+  sel.value = "block"; buildRobotsOutput();
+  return document.querySelector("#robotsOutput").textContent;
+});
+ok(robots.startsWith("User-agent: *\nDisallow:\n"), "grupul „*” are propriul Disallow: " + JSON.stringify(robots.slice(0, 80)));
+await p.__ctx.close();
 await browser.close();
 console.log(`\n==== ${pass} verificări reușite, ${fail} eșuate ====`);
 process.exit(fail ? 1 : 0);
